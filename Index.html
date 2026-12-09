@@ -1,0 +1,34 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SECRET BOARD - EDEN</title>
+<style>
+body { background: black; color: white; text-align: center; padding: 20px; font-family: Arial; }
+textarea { width: 95%; height: 120px; background: #111; color: #00ff00; font-size: 18px; padding: 15px; }
+button { padding: 14px 30px; font-size: 18px; background: #00ff00; border: none; border-radius: 10px; }
+</style>
+</head>
+<body>
+<h1>SECRET BOARD</h1>
+<p>Only you know. Type your idea.</p>
+<textarea id="board" placeholder="Type here..."></textarea>
+<br>
+<button onclick="createIt()">CREATE</button>
+<p id="result"></p>
+<script>
+function createIt() {
+var text = document.getElementById("board").value;
+if (text == "") {
+document.getElementById("result").innerHTML = "Type something first, sir.";
+} else {
+document.getElementById("result").innerHTML = "Oooooooh! EDEN created: " + text;
+}
+}
+</script>
+</body>
+</html>
+
+---
